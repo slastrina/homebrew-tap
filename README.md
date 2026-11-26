@@ -6,6 +6,8 @@ Personal tap. Currently hosts:
 - [Rattleboard](https://github.com/slastrina/rattleboard) — split-flap message board for the menu bar, desktop or full screen
 - [Tokenrunway](https://github.com/slastrina/tokenrunway) — every AI subscription's allowance, resets and spend in the menu bar
 
+- [Third Eye](https://github.com/slastrina/third-eye) — macOS app for Apple Silicon
+
 ## Install
 
 ```bash
@@ -14,8 +16,16 @@ brew trust --tap slastrina/tap   # Homebrew 7+ only loads casks from taps you tr
 brew install --cask caffeinatemenubar
 brew install --cask rattleboard
 brew install --cask tokenrunway
+brew install --cask third-eye
 ```
 
 ## Maintenance
 
-Cask files are bumped for each tagged release of the source repo. Submit changes against the source repo instead.
+The [Sync Homebrew casks](https://github.com/slastrina/homebrew-tap/actions/workflows/sync-casks.yml)
+workflow checks the four apps' latest stable GitHub releases every six hours. It updates a cask when
+a newer version has the exact installer its URL specifies. If the installer is still building,
+the cask keeps its current version and the workflow checks again on the next run.
+
+For an immediate check, open the workflow and select **Run workflow** on `main`. The workflow
+uses the tap repository's built-in token. If GitHub pauses the schedule after 60 days of
+inactivity, re-enable it from the workflow page.

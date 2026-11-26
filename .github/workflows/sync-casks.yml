@@ -1,0 +1,37 @@
+name: Sync Homebrew casks
+
+on:
+  schedule:
+    - cron: '37 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-homebrew-casks
+
+jobs:
+  sync:
+    if: github.repository == 'slastrina/homebrew-tap' && github.ref_name == 'main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Check published installers
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/sync-casks.py
+
+      - name: Publish cask updates
+        run: |
+          if git diff --quiet -- Casks; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- Casks
+          git diff --cached --check
+          git commit -m "Sync casks with GitHub releases"
+          git push origin HEAD:main
