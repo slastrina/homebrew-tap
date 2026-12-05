@@ -9,7 +9,7 @@ from urllib.request import Request, urlopen
 
 
 ROOT = Path(__file__).resolve().parents[1]
-CASKS = ("caffeinatemenubar", "rattleboard", "third-eye", "tokenrunway")
+CASKS = ("caffeinatemenubar", "rattleboard", "slotload", "third-eye", "tokenrunway")
 VERSION = r"(?:0|[1-9][0-9]*)(?:\.(?:0|[1-9][0-9]*)){2}"
 CASK_VERSION = re.compile(r'^  version "(' + VERSION + r')"$', re.MULTILINE)
 CASK_SHA = re.compile(r'^  sha256 "([0-9a-f]{64})"$', re.MULTILINE)

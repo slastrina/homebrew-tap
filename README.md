@@ -5,6 +5,7 @@ Personal tap. Currently hosts:
 - [CaffeinateMenubar](https://github.com/slastrina/caffeinate-menubar) — menubar app that wraps the macOS `caffeinate` command
 - [Rattleboard](https://github.com/slastrina/rattleboard) — split-flap message board for the menu bar, desktop or full screen
 - [Tokenrunway](https://github.com/slastrina/tokenrunway) — every AI subscription's allowance, resets and spend in the menu bar
+- [Slotload](https://github.com/slastrina/slotload) — animates the drives, cards and discs you plug in, with their labels
 
 - [Third Eye](https://github.com/slastrina/third-eye) — macOS app for Apple Silicon
 
@@ -16,13 +17,14 @@ brew trust --tap slastrina/tap   # Homebrew 7+ only loads casks from taps you tr
 brew install --cask caffeinatemenubar
 brew install --cask rattleboard
 brew install --cask tokenrunway
+brew install --cask slotload
 brew install --cask third-eye
 ```
 
 ## Maintenance
 
 The [Sync Homebrew casks](https://github.com/slastrina/homebrew-tap/actions/workflows/sync-casks.yml)
-workflow checks the four apps' latest stable GitHub releases every six hours. It updates a cask when
+workflow checks the five apps' latest stable GitHub releases every six hours. It updates a cask when
 a newer version has the exact installer its URL specifies. If the installer is still building,
 the cask keeps its current version and the workflow checks again on the next run.
 
