@@ -1,6 +1,6 @@
 cask "slotload" do
-  version "0.1.1"
-  sha256 "b97429cb9c0a640fe0711c222d879538ce06c9c98f00e4c9fe04dc91ab7be9d1"
+  version "0.1.2"
+  sha256 "eed2fcd69e2c87403536a3264a6615445bb2b0c0204ce80f7cb069433525840b"
 
   url "https://github.com/slastrina/slotload/releases/download/v#{version}/Slotload_#{version}_universal.dmg"
   name "Slotload"
