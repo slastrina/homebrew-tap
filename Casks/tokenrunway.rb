@@ -1,6 +1,6 @@
 cask "tokenrunway" do
-  version "0.7.0"
-  sha256 "5f3707b6790f4b6ad295cead4dcad11ea3434d8e549939567077753d8047e305"
+  version "0.8.0"
+  sha256 "d46c096f4ca03793c421038fd23c009be58a6c58d5d6ce164feeb4b17df04370"
 
   url "https://github.com/slastrina/tokenrunway/releases/download/v#{version}/Tokenrunway_#{version}_universal.dmg"
   name "Tokenrunway"
