@@ -1,6 +1,6 @@
 cask "pakyard" do
-  version "0.4.0"
-  sha256 "5421e7e5b433a4e3487081e73e557799f4a5cf71090e7f2dea0646b0061845fd"
+  version "0.4.1"
+  sha256 "00ff9e31ffba2d0a4cb0f5b6e6b618c72dd00ba0c9c0fbc4b3038a142c40a0db"
 
   url "https://github.com/slastrina/pakyard/releases/download/v#{version}/Pakyard_#{version}_universal.dmg"
   name "Pakyard"
