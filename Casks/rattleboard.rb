@@ -1,6 +1,6 @@
 cask "rattleboard" do
-  version "0.12.0"
-  sha256 "30ad6d163ecae855b4311c123535ec8ca0df63cf7912c5fde1786440e2bcb2f4"
+  version "0.13.0"
+  sha256 "f66eec4dd0a52cd182948d3fe3bd7d40fc51e2b6e2073a68f0a613e28afb44b8"
 
   url "https://github.com/slastrina/rattleboard/releases/download/v#{version}/Rattleboard_#{version}_universal.dmg"
   name "Rattleboard"
