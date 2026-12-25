@@ -1,6 +1,6 @@
 cask "caffeinatemenubar" do
-  version "0.1.8"
-  sha256 "32bb61e6cafd6f5c36358a189a24f94acff7a502d5083b047a8aa9ec15220438"
+  version "0.1.9"
+  sha256 "6b3d7138e734426cb0c48dd3f9230d36b54830fc150d85dd7e8f380926ba5e3b"
 
   url "https://github.com/slastrina/caffeinate-menubar/releases/download/v#{version}/CaffeinateMenubar.zip"
   name "CaffeinateMenubar"
