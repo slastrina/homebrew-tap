@@ -1,6 +1,6 @@
 cask "undernotch" do
-  version "1.1.1"
-  sha256 "1234eefa16eb6f18d912266cb1aac5c05e823eeee056575a94a7af20fa1b7079"
+  version "1.2.0"
+  sha256 "813e828952175d66b33cfef0894676dbddc93e4951e4117387b74fbdf80006fd"
 
   url "https://github.com/slastrina/undernotch/releases/download/v#{version}/Undernotch_#{version}_universal.dmg"
   name "Undernotch"
